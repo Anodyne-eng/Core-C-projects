@@ -1,0 +1,7 @@
+build/
+bin/
+obj/
+*.exe
+*.out
+*.o
+*.obj
